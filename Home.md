@@ -6,7 +6,7 @@ Vitajte v repozitári lambdapowered.sk, ktorý slúži na nasledovné účely:
 ## Rýchla navigácia
 
 | Platforma | Lambda Academy | Diskusia k obsahu |
-|----------------------------|---------------------------------|
+|---|---|---|
 | [Lambda powered](platform) | [Lambda Academy](lambda-academy) | [Komentáre](komentare) |
 | Platforma | Vzdelavanie | Komentare k obsahu |
 
