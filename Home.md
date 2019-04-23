@@ -12,4 +12,4 @@ Vitajte v repozitári lambdapowered.sk, ktorý slúži na nasledovné účely:
 
 ## Máte otázku alebo potrebujete pomoc?
 
-Pozrite stránku [[Kontakt]] pre spôsoby, ako sa s nami spojiť.
+Pozrite stránku [[Kontakt|contact]] pre spôsoby, ako sa s nami spojiť.
