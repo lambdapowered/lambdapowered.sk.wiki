@@ -5,10 +5,10 @@ Vitajte v repozitári lambdapowered.sk, ktorý slúži na nasledovné účely:
 
 ## Rýchla navigácia
 
-| Platforma | Lambda Academy | Diskusia k obsahu |
+| Obsah Lambda academy | Diskusia k obsahu | Platforma |
 |---|---|---|
-| [Lambda powered](platform) | [Lambda Academy](lambda-academy) | [Komentáre](komentare) |
-| Platforma | Vzdelavanie | Komentare k obsahu |
+| [Ako editovať obsah](content) | [Ako diskutovať](how-to-comment) | [Platforma](platform) |
+| Obsah lambdapowered.sk je vo forme Markdown suborov uložených v git repozitári | Pre diskusiu k obsahu použi sekciu [Issues](https://github.com/lambdapowered/lambdapowered.sk/issues) | O platforme lambda powered a jej službe Academy |
 
 ## Máte otázku alebo potrebujete pomoc?
 
