@@ -1,6 +1,6 @@
 ## Ako diskutovať
 
-Vo všeobecnosti pre diskusiu momentálne používate sekciu Issues tohto repozitára.
+Pre diskusiu momentálne používate sekciu [Issues](https://github.com/lambdapowered/lambdapowered.sk/issues) tohto repozitára.
 
 ### Diskusia k obsahu
 
